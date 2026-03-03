@@ -1,0 +1,232 @@
+/* privacy.css */
+:root {
+  --bg: #ffffff;
+  --text: #121212;
+  --muted: #5d5d5d;
+  --border: rgba(0, 0, 0, 0.10);
+  --card: rgba(0, 0, 0, 0.03);
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  --radius: 16px;
+  --radius-lg: 22px;
+  --max: 1120px;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+
+.privacy { min-height: 100vh; }
+
+.privacy__container {
+  width: min(var(--max), 100%);
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.privacy__hero {
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(180deg, rgba(0,0,0,0.03), rgba(0,0,0,0));
+  padding: 48px 0 28px;
+}
+
+.privacy__kicker {
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.privacy__title {
+  margin: 0 0 8px;
+  font-size: clamp(28px, 4vw, 44px);
+  line-height: 1.12;
+}
+
+.privacy__meta {
+  margin: 0 0 16px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.privacy__notice {
+  border: 1px solid var(--border);
+  background: #fff;
+  border-radius: var(--radius-lg);
+  padding: 14px 16px;
+  box-shadow: var(--shadow);
+}
+
+.privacy__notice p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.privacy__body {
+  padding: 28px 0 56px;
+}
+
+.privacy__grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 22px;
+  align-items: start;
+}
+
+/* TOC */
+.privacy__toc {
+  position: sticky;
+  top: 16px;
+  border: 1px solid var(--border);
+  background: #fff;
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+
+.privacy__tocTitle {
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+
+.privacy__toc nav {
+  display: grid;
+  gap: 6px;
+}
+
+.privacy__tocLink {
+  text-decoration: none;
+  color: var(--text);
+  font-size: 14px;
+  padding: 10px 10px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  background: rgba(0,0,0,0.02);
+  transition: transform 120ms ease, background 120ms ease, border-color 120ms ease;
+}
+
+.privacy__tocLink:hover {
+  background: rgba(0,0,0,0.04);
+  border-color: var(--border);
+  transform: translateY(-1px);
+}
+
+/* Content */
+.privacy__content {
+  border: 1px solid var(--border);
+  background: #fff;
+  border-radius: var(--radius-lg);
+  padding: 18px 18px 22px;
+  box-shadow: var(--shadow);
+}
+
+.privacy__section {
+  padding: 10px 0 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.privacy__section:last-of-type {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.privacy__section h2 {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+.privacy__section p {
+  margin: 0 0 10px;
+  line-height: 1.75;
+}
+
+.privacy__section ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  line-height: 1.75;
+}
+
+.privacy__section li {
+  margin: 8px 0;
+}
+
+.privacy__callout {
+  margin-top: 12px;
+  border-left: 4px solid rgba(0,0,0,0.18);
+  background: rgba(0,0,0,0.03);
+  border-radius: 12px;
+  padding: 12px 12px;
+  line-height: 1.7;
+}
+
+.privacy__contactCard {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  border: 1px solid var(--border);
+  background: rgba(0,0,0,0.02);
+  border-radius: var(--radius);
+  padding: 14px;
+}
+
+.privacy__label {
+  margin: 0 0 4px;
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+}
+
+.privacy__value {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.privacy__muted {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.privacy__divider {
+  height: 1px;
+  background: var(--border);
+  margin: 18px 0 12px;
+}
+
+.privacy__footerNote {
+  margin: 0;
+  line-height: 1.75;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 980px) {
+  .privacy__grid {
+    grid-template-columns: 1fr;
+  }
+  .privacy__toc {
+    position: relative;
+    top: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .privacy__hero {
+    padding: 38px 0 22px;
+  }
+  .privacy__notice {
+    padding: 12px 12px;
+  }
+  .privacy__content {
+    padding: 14px 12px 16px;
+  }
+  .privacy__contactCard {
+    grid-template-columns: 1fr;
+  }
+  .privacy__tocLink {
+    padding: 10px 9px;
+  }
+}

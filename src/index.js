@@ -1,6 +1,15 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import './index.css';
+import './assets/css/style.css';
+import './assets/css/about.css';
+import './assets/css/contact.css';
+import './assets/css/products.css';
+import './assets/css/cart.css';
+import './assets/css/checkout.css';
+import './assets/css/customCakes.css';
+import './assets/css/terms.css';
+import './assets/css/privacy.css';
+import './assets/css/delivery-payment.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 

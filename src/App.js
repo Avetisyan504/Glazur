@@ -1,24 +1,38 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
+// import ScrollToTop from "./components/ScrollToTop";
+import Home from './components/Home';
+import About from './components/About';
+import Contact from './components/Contact';
+import Products from './components/Products';
+import Cart from './components/Cart';
+import Checkout from './components/Checkout';
+import CustomCakes from './components/CustomCakes';
+import TermsPage from './Terms/Terms';
+import PrivacyPolicy from './privacy/PrivacyPolicy';
+import DeliveryPayment from './privacy/DeliveryPayment';
 
-function App() {
+
+
+
+
+function App(props) {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <BrowserRouter>
+    {/* <ScrollToTop/> */}
+        <Routes>
+          <Route path='/' element={<Home/>}/>
+          <Route path='/about' element={<About/>}/>
+          <Route path='/contact' element={<Contact/>}/>
+          <Route path='/products' element={<Products/>}/>
+          <Route path='/cart' element={<Cart/>}/>
+          <Route path='/checkout' element={<Checkout/>}/>
+          <Route path='/custom-cakes' element={<CustomCakes/>}/>
+          <Route path='/terms' element={<TermsPage/>}/>
+          <Route path='/privacy' element={<PrivacyPolicy/>}/>
+          <Route path='/delivery-payment' element={<DeliveryPayment/>}/>
+        </Routes>
+    </BrowserRouter>
   );
 }
 
